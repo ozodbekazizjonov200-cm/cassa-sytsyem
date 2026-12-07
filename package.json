@@ -1,0 +1,10 @@
+{
+  "name": "kasoviy-sistema-root",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix pos-system run dev",
+    "build": "npm --prefix pos-system run build",
+    "preview": "npm --prefix pos-system run preview"
+  }
+}
+
